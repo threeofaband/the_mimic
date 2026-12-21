@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dyjomrvy5pu5v"]
+
+[ext_resource type="PackedScene" uid="uid://bjxidue8cu3k" path="res://source/enemies/nobody.tscn" id="1_l6a46"]
+[ext_resource type="Script" uid="uid://f7qgje2lo48v" path="res://mods/detdep/source/enemies/nobody/nobody_mimic.gd" id="2_qlqfb"]
+
+[node name="Nobody" unique_id=2073064273 instance=ExtResource("1_l6a46")]
+script = ExtResource("2_qlqfb")
+idle_after_flinching = true

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dj26pu0lvdojg"]
+
+[ext_resource type="PackedScene" uid="uid://l4nxtxu77eyo" path="res://mods/detdep/source/characters/sprites/mimic_sprite.tscn" id="1_8ha70"]
+[ext_resource type="Script" uid="uid://rctphdoo283y" path="res://mods/detdep/source/characters/mimic.gd" id="1_ner4w"]
+
+[node name="Mimic" type="Node2D" unique_id=720261082]
+z_index = 5
+script = ExtResource("1_ner4w")
+metadata/_custom_type_script = "uid://8k8uiuj8wxlt"
+
+[node name="Sprite" parent="." unique_id=844123301 instance=ExtResource("1_8ha70")]

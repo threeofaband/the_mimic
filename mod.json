@@ -1,0 +1,9 @@
+{
+	"id": "themimic",
+	"packs":[
+		{
+			"path":"themimic.pck",
+			"override":true
+		}
+	]
+}

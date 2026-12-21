@@ -1,0 +1,64 @@
+:mimic:
+	:first_run:
+		:image:
+			mimic_1
+
+		:name:
+			Rowan Merrit’s Letter
+
+		:0:
+			Archmage Rowan Merrit,
+
+		:1:
+			Your recent marriage application has been rejected.
+
+		:2:
+			Upon review it was found that the other party
+			listed does not have any legal records.
+			 
+		:3:
+			::
+				The provided reason "was created in a dungeon by a lich" was not accepted,
+				
+			::
+				frankly because it would not be worth our time
+				to decide how to manage this unusual circumstance.
+
+		:4:
+			Reminder that mimics are not a protected species,
+			and can be legally killed if unregistered and left unattended.
+
+		:5:
+			The Bureau of Love
+
+	:first_win:
+		:image:
+			mimic_2
+
+		:name:
+			Nimtie’s Letter
+
+		:0:
+			Muir Kelsorrow Merrit,
+
+		:1:
+			Following receival of your missing proof of citizenship,
+			your updated marriage application has been accepted.
+
+		:2:
+			You and your spouse have each been permitted one week
+			unpaid time off to celebrate, starting the day of writing.
+
+		:3:
+			::
+				Note that due to the income level of your spouse,  
+			
+			::
+				your previously accepted support benefits have been revoked.
+
+		:4:
+			It is expected that any assistance you have already or were going to
+			receive will be repaid to the Party within the following week.
+
+		:5:
+			The Bureau of Love

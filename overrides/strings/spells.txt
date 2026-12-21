@@ -1,0 +1,4 @@
+:red_letter:
+	:mimic:
+		Upgrade Translatiion Guide to Notated Translatiion Guide.
+		Notated Translatiion Guide allows converting Cursed tiles.

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://b11o0dblryie7"]
+
+[ext_resource type="Script" uid="uid://bb6veay86t0dw" path="res://mods/themimic/mod_packer.gd" id="1_f3xcn"]
+
+[node name="ModPacker" type="Node" unique_id=1960799641]
+script = ExtResource("1_f3xcn")
+mod_id = "themimic"
+pack_name = "themimic"
+pack_zip = true

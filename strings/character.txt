@@ -1,0 +1,40 @@
+:mimic: {inherits :default:}
+	:title:
+		Mimic
+
+	:name:
+		{"Muir Kelsorrow Merrit" if trans}{"Muir" not trans}
+	
+	:select_title:
+		The Mimic
+	
+	:description:
+		{"Someone who chose to live her own path." if trans}{"A monster who chose to leave its dungeon." not trans}
+		{"Wife of the Red Archmage." if trans}{"Associate of the Archmages' Guild." not trans}
+
+	:spell_description:
+		Convert tiles to Greek wildcard or number.
+
+	:info_title:
+		Info
+
+	:info:
+		Cursed tiles naturally spawn.
+
+	:sex:
+		{"F" if trans}{"N/A" not trans}
+
+	:pronouns:
+		{"she/her" if trans}{"it/its" not trans}
+
+	:height:
+		{"5-5" if trans}{"5-2" not trans}
+
+	:weight:
+		162
+
+	:occupation:
+		{"ADVENTURERS' GUILD" if trans}{"N/A" not trans}
+
+	:credit:
+		Game sounds (canicao commission for TomsYaLad)

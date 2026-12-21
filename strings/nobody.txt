@@ -1,0 +1,381 @@
+:p:
+	{"." not control}{"$" if control}
+
+# Censor Start
+:c_st:
+	{"[color=#00000044][shake rate=10.0 level=2]" not trans}
+
+# Censor End
+:c_en:
+	{"[/shake][/color]" not trans}
+
+:c_I:
+	{:c_st:}I{:c_en:}
+	
+:c_it:
+	{:c_st:}it{:c_en:}
+
+:c_Im:
+	{:c_st:}I’m{:c_en:}
+
+:c_Ill:
+	{:c_st:}I’ll{:c_en:}
+
+:c_me:
+	{:c_st:}me{:c_en:}
+
+:c_my:
+	{:c_st:}my{:c_en:}
+
+:c_My:
+	{:c_st:}My{:c_en:}
+
+:c_myself:
+	{:c_st:}myself{:c_en:}
+
+:c_You:
+	{:c_st:}You{:c_en:}
+
+:c_you:
+	{:c_st:}you{:c_en:}
+
+:c_your:
+	{:c_st:}your{:c_en:}
+
+:c_youre:
+	{:c_st:}you’re{:c_en:}
+
+:c_Youre:
+	{:c_st:}You’re{:c_en:}
+
+:c_youve:
+	{:c_st:}you’ve{:c_en:}
+	
+:c_Youve:
+	{:c_st:}You’ve{:c_en:}
+
+:mimic:
+	:intro:
+		:flags:
+			pre_trans priority first_encounter
+
+		::
+			Can you please sign these
+			papers for {:c_me:}?
+
+			:flags:
+				character
+
+		::
+			This is the Bureau of Pronouns,
+			not the Bureau of the Census.
+
+		::
+			This is the closest government
+			building that {:c_I:} could get in
+			without getting shot.
+
+		::
+			And anyway, {:c_Im:} not an ‘{:c_it:}’.
+
+			:flags:
+				character
+
+		::
+			Closest—
+
+			:flags:
+				cutoff
+
+		::
+			{:c_You:} don’t even live in this state.
+
+			:flags:
+				nobody
+
+		::
+			I know.
+
+
+	:red:
+		:flags:
+			difficulty_9 priority story	
+
+		::
+			Do you not like your job?
+
+			:flags:
+				character
+
+		::
+			Pardon?
+
+		::
+			Every time I’ve come in
+			here you seem tired of it.
+
+		::
+			Take it from me, you don’t have to
+			accept the role in life you’ve been given.
+
+			:flags:
+				character
+
+		::
+			I have my reasons for working here.
+
+		::
+			Are they worth it?
+
+		::
+			Undeniably.
+
+
+	:hazel:
+		:flags:
+			difficulty_10 priority story
+
+		::
+			Did {:c_you:} actually walk all the way here like that?
+
+		::
+			{:c_You:} could have gotten a trolley
+			or something to ride on, surely.
+
+			:flags:
+				nobody
+
+		::
+			The Palace doesn’t have a wheelchair ramp.
+
+		::
+			That’s true.
+
+		::
+			I suppose the Party doesn’t tend
+			to employ anyone who’d need one.
+
+			:flags:
+				nobody
+
+
+	:luggage: 
+		:flags:
+			pre_trans
+
+		::
+			Why is there a mimic in my office?
+			Get out.
+
+		::
+			{:c_I:} need these signed and {:c_Im:}
+			not taking no for an answer.
+
+		::
+			I don’t need to take this from walking luggage.
+
+		::
+			Oh, you’re going down!
+
+
+	:birthdays:
+		::
+			{:c_Youve:} got {:c_your:} and both of {:c_your:} 
+			parent’s birthdays listed as “unknown”?
+
+		::
+			This is outside of my usual scope
+			of work, could {:c_you:} at least try?
+
+			:flags:
+				nobody
+
+		::
+			It’s not like Kelsorrow wrote
+			down the dates that he created
+			Mahmi or {:c_myself:}.
+
+		::
+			And {:c_I:} get an "underflow error"
+			if {:c_I:} put in his birth year.
+
+			:flags:
+				character
+
+		::
+			[font_size=20]...[/font_size]
+
+		::
+			The system goes back
+			as far as the 1800s.
+
+			:flags:
+				nobody
+
+		::
+			{:c_I:} know.
+
+
+	:eyes:
+		::
+			I could swear {:c_your:} eyes were 
+			the other way around last time.
+
+		::
+			As in, mirrored horizontally.
+
+			:flags:
+				nobody
+
+		::
+			They might have been,
+			that can happen when
+			you have to shapeshift.
+
+		::
+			Sounds nice.
+
+		::
+			Having to remember how
+			to do your own face?
+
+		::
+			No, being able to—
+
+			:flags:
+				cutoff
+
+		::
+			Whatever.
+
+			:flags:
+				nobody
+
+
+	:ears:
+		::
+			Not having ears must explain
+			why {:c_you:} keep walking
+			back into my office.
+
+		::
+			Humanoids have a lot
+			of parts, okay?
+
+
+	:holymagic:
+		::
+			It says here {:c_you:}
+			can use holy magic.
+
+		::
+			{:c_Im:} still in training, but yes, {:c_I:} can.
+
+		::
+			Could {:c_you:} turn my water into
+			wine before we start?
+
+		::
+			Sorry, {:c_I:} don't know that spell.
+
+
+	:polite:
+		::
+			{:c_Youve:} been much more polite
+			than most of the people who
+			barge into my office uninvited.
+
+		::
+			Thank you... {:c_I:} think.
+
+		::
+			That doesn't mean I'm not going to call security.
+
+		::
+			Well—
+
+			:flags:
+				cutoff
+
+		::
+			{:c_Youve:} already dealt with them,
+			haven't you?
+
+		::
+			{:c_I:} didn't kill them, if
+			that's what you're implying!
+
+
+	:good:
+		::
+			{:c_You:} know, {:c_I:} try to see the
+			good in everyone, but you're
+			making that really difficult.
+
+		::
+			I'm just trying to look out
+			for myself and do my job.
+
+		::
+			You can do that [shake rate=10.0 level=1][b]and[/b][/shake] help other people.
+
+		::
+			No, I really can't.
+
+
+	:good:
+		::
+			{:c_You:} know, {:c_I:} try to see the
+			good in everyone, but you're
+			making that really difficult.
+
+		::
+			I'm just trying to look out
+			for myself and do my job.
+
+		::
+			You can do that [shake rate=10.0 level=1][b]and[/b][/shake] help other people.
+
+		::
+			No, I really can't.
+
+
+	:another:
+		::
+			There was another mimic in here earlier.
+
+		::
+			{:c_You:} wouldn't happen to know them, would {:c_you:}?
+
+			:flags:
+				nobody
+
+		::
+			Did you get their name?
+
+		::
+			It started with an M?
+
+		::
+			[font_size=20]...[/font_size]
+
+		::
+			Could you give me a color?
+
+			:flags:
+				character
+
+
+	:ex_letter:
+		:flags:
+			special
+
+		::
+			Also, I think this
+			letter is for you?
+
+			:flags:
+				character
+
+		::
+			You can just throw that away.

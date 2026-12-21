@@ -1,0 +1,15 @@
+:name:
+	Translation Guide{"?" if curse "cursed"}
+
+:description:
+	Select the left or right side of a tile to convert to the corresponding value Greek wildcard or number.
+	{"Converted tiles become cursed." if curse "cursed"}
+
+:label:
+	Greek or number
+
+:charge_category:
+	auto
+
+:max_charge:
+	3
